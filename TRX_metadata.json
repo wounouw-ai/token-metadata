@@ -1,0 +1,15 @@
+{
+  "name": "TRAX",
+  "symbol": "TRX",
+  "description": "Just a TRAX",
+  "image": "https://i.ibb.co/35Y8bwtZ/images.png",
+  "properties": {
+    "category": "image",
+    "files": [
+      {
+        "uri": "https://i.ibb.co/35Y8bwtZ/images.png",
+        "type": "image/png"
+      }
+    ]
+  }
+}
